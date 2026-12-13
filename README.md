@@ -1,11 +1,15 @@
 # Nava
 
-Nava is an Android music streaming and social application built for the Mobile Device Programming course. It combines catalog discovery and playback with personal libraries, playlists, user profiles, and real-time conversations.
+Nava is an Android music streaming and social application built as a mobile music and messaging app. It combines catalog discovery and playback with personal libraries, playlists, user profiles, and real-time conversations.
 
-- **University** · Amirkabir University of Technology
-- **Course** · Mobile Device Programming, Spring 2026
-- **Instructor** · Dr. Masoumeh Taremirad
 - **Project type** · Team final project
+
+## What it does
+
+- Streams music with background playback, media notifications, queue controls, and crossfade, using Media3 and ExoPlayer.
+- Supports discovery, paginated catalog search, listening history, and personal library and playlist interactions.
+- Includes profiles, follow relationships, real-time conversations, and track sharing.
+- Provides Supabase migrations and storage policies for catalog and account data, with optional offline playback features controlled by the app and backend.
 
 ## Architecture
 
